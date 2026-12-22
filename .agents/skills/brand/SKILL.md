@@ -1,3 +1,8 @@
+---
+name: brand
+description: Use this skill for any UI work to apply Accountable’s brand guidelines.
+---
+
 # Brand
 
 ## Fonts
