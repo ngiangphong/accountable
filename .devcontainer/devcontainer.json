@@ -1,0 +1,8 @@
+{
+  "name": "Accountable",
+  "build": { "dockerfile": "Dockerfile", "target": "slim" },
+  "remoteUser": "node",
+  "runArgs": ["--shm-size=1g", "--security-opt=seccomp=unconfined"],
+  "forwardPorts": [5173, 8000],
+  "postCreateCommand": "git --version && node --version && npm --version && uv --version && python3.12 --version && codex --version"
+}
